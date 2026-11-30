@@ -476,7 +476,7 @@ footer{padding:22px 0 calc(40px + env(safe-area-inset-bottom));color:var(--ink-3
   $('trust').innerHTML = `<b>${cases.length} ${word(cases.length, 'демо-сайт', 'демо-сайта', 'демо-сайтов')}</b> в ${niches.length} ${word(niches.length, 'нише', 'нишах', 'нишах')} – откройте любой и посмотрите вживую`;
   $('whoMe').innerHTML = `${D.photo ? `<img src="${esc(D.photo)}" alt="">` : ''}<div>${esc(D.name)}<small>Отвечаю лично, обычно в течение дня</small></div>`;
   const firstLink = links.find((l) => !l.copy);
-  if (firstLink) { const t = $('heroTalk'); t.href = firstLink.href; t.target = '_blank'; t.rel = 'noopener'; }
+  if (firstLink) { const t = $('heroTalk');  }
   const moreN = ordered.length - top3.length;
   $('worksCnt').textContent = `ещё ${moreN} ${word(moreN, 'сайт', 'сайта', 'сайтов')}`;
 
